@@ -1,0 +1,20 @@
+{
+  "best": "svm",
+  "results": {
+    "logistic_regression": {
+      "cv_accuracy_mean": 0.9583,
+      "cv_accuracy_std": 0.0264,
+      "test_accuracy": 0.9333
+    },
+    "random_forest": {
+      "cv_accuracy_mean": 0.95,
+      "cv_accuracy_std": 0.0312,
+      "test_accuracy": 0.9
+    },
+    "svm": {
+      "cv_accuracy_mean": 0.9667,
+      "cv_accuracy_std": 0.0167,
+      "test_accuracy": 0.9667
+    }
+  }
+}
