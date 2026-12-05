@@ -2,6 +2,12 @@
 
 A complete, tested machine learning pipeline on the classic Iris dataset: three classifiers compared with stratified cross-validation, the best one saved and served by a small prediction CLI.
 
+## Screenshots
+
+![Training and prediction](screenshots/training.png)
+
+_Captured from a real run._
+
 ## Results (committed in `models/results.json`)
 
 | Model | CV accuracy | Test accuracy |
