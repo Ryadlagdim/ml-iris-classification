@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Iris Classifier - static demo</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><p class="kicker">Field notes / static demo</p><h1>Which iris is it?</h1><p>Measure a flower with the sliders. The logistic-regression model from the Python project names the species and shows how sure it is.</p></header>
+<div class="layout"><form id="f" class="paper" novalidate></form>
+<aside class="paper"><p class="kicker">Best match</p><p id="species" class="species" aria-live="polite"></p><div id="probs"></div><p class="small" id="acc"></p><button id="rnd" type="button">Try a real sample</button></aside></div>
+<footer><p>Static demo of the Python project <a href="https://github.com/Ryadlagdim/ml-iris-classification">ml-iris-classification</a>. Uses the classic Iris dataset that ships with scikit-learn. Model exported by <code>export_demo.py</code>.</p></footer>
+</main><script src="data.js"></script><script src="app.js"></script></body></html>
